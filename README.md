@@ -1,1 +1,1 @@
-"VB6 - Proyecto de Finanzas_V2 - TextilPCTx" 
+"VB6 - Proyecto de FINANZAS_TEXTIL - HV_FullStack" 
